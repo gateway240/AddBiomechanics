@@ -8,7 +8,7 @@ It's important to rebuild the Dockerfile each time we want to launch a new serve
 cd server
 docker build . -t add-biomechanics
 
-docker run -it -v ~/data:/root/data -v ./:/root/app add-biomechanics
+docker run --user $(id -u):$(id -g) -it -v $HOME/data:/data -v ./:/app add-biomechanics
 ```
 
 ```bash
