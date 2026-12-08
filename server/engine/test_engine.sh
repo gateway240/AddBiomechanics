@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-TEST_NAME="smpl_09_all"
+TEST_NAME="smpl_11_all"
 
 CURR_DIR=`pwd`
 echo $CURR_DIR

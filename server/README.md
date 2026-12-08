@@ -10,3 +10,9 @@ docker build . -t add-biomechanics
 
 docker run -it -v ~/data:/root/data -v ./:/root/app add-biomechanics
 ```
+
+```bash
+SOURCE_DIR="engine/tests/data/smpl_11_all/osim_results/IK"
+DEST_DIR="$HOME/data/kuopio-full-body-dataset-results/s03_aligned/11"
+cp "$SOURCE_DIR"/*.mot "$DEST_DIR"/
+```
